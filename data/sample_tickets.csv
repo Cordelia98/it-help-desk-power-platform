@@ -1,0 +1,31 @@
+﻿Title,Description,Category,Priority,Ticket Status,Requester Email,Resolution Notes,Record Created On
+VPN bağlantısı kopuyor,Evden çalışırken VPN her 10 dakikada bir kopuyor.,VPN,Medium,Resolved,ayse.yilmaz@ornek.com,VPN istemcisi güncellendi.,2026-12-01
+Şifre süresi doldu,Bilgisayara girişte şifrenin süresi doldu uyarısı çıkıyor.,Password & Account,High,Resolved,mehmet.kaya@ornek.com,Self servis sıfırlama adımları paylaşıldı.,2026-12-01
+Yazıcı kâğıt sıkışması,2. kat yazıcısında sürekli kâğıt sıkışıyor.,Printer,Low,Resolved,zeynep.demir@ornek.com,Yazıcının kâğıt tamburu temizlendi.,2026-12-02
+Outlook mail göndermiyor,E-postalar Giden Kutusu'nda takılı kalıyor.,Email,High,Resolved,can.ozturk@ornek.com,Çevrimdışı çalış modu kapatıldı.,2026-12-02
+Teams kamera görünmüyor,Toplantılarda kamera siyah ekran gösteriyor.,Teams,Medium,Resolved,elif.sahin@ornek.com,Windows kamera izni açıldı.,2026-12-03
+Hesap kilitlendi,Yanlış şifre girişinden sonra hesabım kilitlendi.,Password & Account,Critical,Resolved,burak.celik@ornek.com,Hesap kilidi IT tarafından açıldı.,2026-12-04
+VPN'e bağlanılamıyor,VPN istemcisi kimlik doğrulama hatası veriyor.,VPN,High,Resolved,selin.arslan@ornek.com,Kullanıcı hesabı VPN grubuna eklendi.,2026-12-05
+Yeni yazıcı ekleme,3. kattaki yazıcıyı bilgisayarıma ekleyemiyorum.,Printer,Low,Resolved,emre.dogan@ornek.com,Yazıcı ekleme adımları paylaşıldı.,2026-12-05
+MFA kodu gelmiyor,Doğrulama uygulamasına kod gelmiyor.,Password & Account,High,Resolved,deniz.aydin@ornek.com,Telefon saati otomatik ayara alındı.,2026-12-08
+Posta kutusu dolu,Posta kutum dolu uyarısı alıyorum.,Email,Medium,Resolved,ayse.yilmaz@ornek.com,Arşivleme politikası açıklandı.,2026-12-08
+Teams toplantıya katılamıyorum,Toplantı bağlantısına tıklayınca hata alıyorum.,Teams,High,Resolved,kerem.yildiz@ornek.com,Teams önbelleği temizlendi.,2026-12-09
+Tüm ekip VPN'e bağlanamıyor,Satış ekibinin tamamı sabahtan beri VPN'e bağlanamıyor.,VPN,Critical,Resolved,mehmet.kaya@ornek.com,VPN sunucusu yeniden başlatıldı.,2026-12-10
+Şüpheli e-posta aldım,Banka gibi görünen şüpheli bir e-posta geldi.,Email,Critical,Resolved,zeynep.demir@ornek.com,E-posta oltalama olarak işaretlendi ve engellendi.,2026-12-11
+Yazıcı çevrimdışı,Muhasebe yazıcısı çevrimdışı görünüyor.,Printer,Medium,Resolved,can.ozturk@ornek.com,Yazıcının ağ kablosu yeniden takıldı.,2026-12-12
+Teams mesajları gelmiyor,Teams'te sohbet mesajları geç geliyor.,Teams,Low,Resolved,elif.sahin@ornek.com,Teams güncellendi.,2026-12-14
+Şifremi unuttum,Tatil dönüşü şifremi hatırlamıyorum.,Password & Account,High,Resolved,burak.celik@ornek.com,Şifre sıfırlandı.,2026-12-15
+Outlook açılmıyor,Outlook profil yüklenemedi hatası veriyor.,Email,High,Resolved,selin.arslan@ornek.com,Outlook profili yeniden oluşturuldu.,2026-12-15
+VPN yavaş,VPN açıkken dosya sunucusu çok yavaş.,VPN,Low,In Progress,emre.dogan@ornek.com,,2026-12-16
+Toplantı odası ekranı çalışmıyor,Büyük toplantı odasındaki Teams ekranı açılmıyor.,Teams,High,In Progress,deniz.aydin@ornek.com,,2026-12-17
+Yazıcı renkli basmıyor,Pazarlama yazıcısı sadece siyah beyaz basıyor.,Printer,Low,Resolved,kerem.yildiz@ornek.com,Renkli toner değiştirildi.,2026-12-18
+Hesabım yetkisiz giriş uyarısı veriyor,Hesabıma bilmediğim bir yerden giriş denemesi bildirimi geldi.,Password & Account,Critical,Resolved,ayse.yilmaz@ornek.com,Şifre sıfırlandı ve oturumlar kapatıldı.,2026-12-19
+E-posta eki açılmıyor,Gelen PDF ekleri açılmıyor.,Email,Medium,In Progress,mehmet.kaya@ornek.com,,2026-12-21
+VPN sertifika hatası,VPN bağlanırken sertifika hatası çıkıyor.,VPN,High,In Progress,zeynep.demir@ornek.com,,2026-12-22
+Teams mikrofon yankı yapıyor,Toplantılarda sesim yankılanıyor.,Teams,Medium,New,can.ozturk@ornek.com,,2026-12-22
+Yazıcı tarayıcı çalışmıyor,Yazıcının tarama özelliği e-posta göndermiyor.,Printer,Medium,New,elif.sahin@ornek.com,,2026-12-23
+Paylaşılan posta kutusuna erişim,Destek ekibinin ortak posta kutusunu göremiyorum.,Email,Medium,New,burak.celik@ornek.com,,2026-12-23
+Şifre değiştirme hatası,Yeni şifre gereksinimleri karşılamıyor hatası alıyorum.,Password & Account,Low,New,selin.arslan@ornek.com,,2026-12-24
+Yeni bilgisayar talebi,"Bilgisayarım çok yavaş, yenisini talep ediyorum.",Other,Low,New,emre.dogan@ornek.com,,2026-12-24
+Excel lisans uyarısı,Excel açılırken lisans etkinleştirme uyarısı çıkıyor.,Other,Medium,New,deniz.aydin@ornek.com,,2026-12-26
+VPN bağlantısı tamamen düştü,Uzaktan çalışan ekip VPN'e hiç bağlanamıyor.,VPN,Critical,New,kerem.yildiz@ornek.com,,2026-12-28
