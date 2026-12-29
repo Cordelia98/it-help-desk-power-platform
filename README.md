@@ -159,15 +159,6 @@ Resolution Rate = DIVIDE([Resolved Tickets], [Total Tickets])
 └── screenshots/
 ```
 
-## 🚀 How to Import
-
-1. Open [make.powerapps.com](https://make.powerapps.com) → **Solutions** → **Import solution**
-2. Select `solution/ITHelpDesk_1_0_0_3.zip`
-3. Create the connections (Dataverse, Office 365 Outlook) when prompted
-4. Turn on the three cloud flows
-5. Optionally import `data/sample_tickets.csv` into the Ticket table (turn the flows off during the import)
-6. Open the `.pbix` file in Power BI Desktop and point the Dataverse source to your environment
-
 ## 🧰 Tech Stack
 
 `Dataverse` · `Power Apps (model-driven)` · `Power Automate` · `AI Builder` · `Copilot Studio` · `Power BI` · `DAX` · `Power Query`
