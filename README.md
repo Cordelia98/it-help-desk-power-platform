@@ -163,6 +163,3 @@ Resolution Rate = DIVIDE([Resolved Tickets], [Total Tickets])
 
 `Dataverse` · `Power Apps (model-driven)` · `Power Automate` · `AI Builder` · `Copilot Studio` · `Power BI` · `DAX` · `Power Query`
 
----
-
-👩‍💻 **Eda Fırat** — [GitHub](https://github.com/Cordelia98)
